@@ -10,7 +10,7 @@ const Projects = () => {
                 demo: "https://financial-dashboard-two-livid.vercel.app/",
                 github: "https://github.com/jmidoriy1/Financial-Dashboard"
             },
-            image: "linear-gradient(to right bottom, #1e293b, #0f172a)" // Placeholder
+            image: "linear-gradient(to right bottom, #1e293b, #0f172a)"
         },
         {
             title: "Library Management System",
@@ -19,7 +19,17 @@ const Projects = () => {
             links: {
                 github: "https://github.com/jmidoriy1/LIBRARY-MANAGEMENT-SYSTEM"
             },
-            image: "linear-gradient(to right bottom, #111827, #1f2937)" // Placeholder
+            image: "linear-gradient(to right bottom, #111827, #1f2937)"
+        }
+        {
+            title: "Floppy Bird",
+            description: "A modern take on a viral classic. This project explores the intersection of rapid prototyping and AI-assisted development, leveraging AI Studio to refine game mechanics and TypeScript logic for a polished user experience.",
+            tech: ["Typescript", "HTML", "AIStudio"],
+            links: {
+                demo: "https://floppybird-delta-silk.vercel.app/",
+                github: "https://github.com/jmidoriy1/Flappybird"
+            },
+            image: "linear-gradient(to right bottom, #111827, #1f2937)"
         }
     ];
 
